@@ -1,0 +1,5 @@
+{
+  "name": "NID Running CRM ",
+  "description": "A specialized AI CRM interface for NID Running to analyze runner profiles, generate brand stories, and manage community relationships.",
+  "requestFramePermissions": []
+}
